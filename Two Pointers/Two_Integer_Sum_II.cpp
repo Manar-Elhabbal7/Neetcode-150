@@ -5,7 +5,6 @@
 class Solution {
    public:
     vector<int> twoSum(vector<int>& numbers, int target) {
-        vector<int> ans;
         int n = numbers.size();
 
         for (int i = 0; i < n; i++) {
