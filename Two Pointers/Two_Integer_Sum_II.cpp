@@ -30,25 +30,22 @@ class Solution {
 class Solution {
    public:
     vector<int> twoSum(vector<int>& numbers, int target) {
-        vector<int> ans;
         int n = numbers.size(), l = 0, r = n - 1;
-
         int num = numbers[l];
 
         while (l < r) {
             if (numbers[r] + numbers[l] == target) {
-                ans.push_back(l + 1);
-                ans.push_back(r + 1);
-                break;
+                return {l + 1, r + 1};
             } else if (numbers[r] + numbers[l] < target) {
                 l++;
             } else {
                 r--;
             }
         }
-        return ans;
+        return {};
     }
 };
+
 
 
 // Time Complexity : O(n log n)
